@@ -1,0 +1,31 @@
+{
+	"result": "ok",
+	"data": {
+		"access_token": "c4806949-2af8-44d2-b9c3-469ff86cbb8c",
+		"limiteCredito": "123.98",
+		"idPlano": "LMSC035",
+		"ubigeo": "0000000048",
+		"origen": "P",
+		"tipSrv": "0061",
+		"idContrato": "35819080",
+		"idCliente": "26750155",
+		"codTecnologia": "5",
+		"reglaValidacion": "DIA_SIGUIENTE",
+		"monto": "137.5",
+		"descripcion": "Plan HFC 3PLay",
+		"idOfertaProducto": "1492",
+		"nombreComercial": "Plan HFC 3 PLAY",
+		"descripcionProducto": "3 PLAY",
+		"idProducto": "10622",
+		"campania": "HFC CP REGULAR",
+		"cicloFact": "31-03-2024",
+		"direccionCliente": "CA MANUEL SCORZA 214",
+		"distritoCliente": "SANTIAGO DE SURCO",
+		"provinciaCliente": "LIMA",
+		"departamentoCliente": "LIMA",
+		"paisCliente": "Peru",
+		"codSubTipoOrden": "HFCPCPJ17",
+		"tipTra": "695",
+		"codMotot": "1010"
+	}
+}

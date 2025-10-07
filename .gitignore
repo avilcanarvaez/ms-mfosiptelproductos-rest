@@ -1,0 +1,34 @@
+#####################
+# Project Specific
+######################
+!.mvn/wrapper/maven-wrapper.jar
+/target/
+
+######################
+# Eclipse
+######################
+*.pydevproject
+.project
+.metadata
+tmp/
+tmp/**/*
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.classpath
+.settings/
+.settings/org.eclipse.core.resources.prefs
+.loadpath
+.factorypath
+/src/main/resources/rebel.xml
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache

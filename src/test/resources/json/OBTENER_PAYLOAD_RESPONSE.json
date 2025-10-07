@@ -1,0 +1,12 @@
+{
+	"auditResponse": {
+		"idTransaccion": "8clbjkijgc3fafi109in",
+		"metodo": "seguridad/obtenerpayload",
+		"fecha": "2024-03-14T11:40:39.600-05:00",
+		"codigoRespuesta": "0",
+		"mensajeRespuesta": "Autenticacion valida"
+	},
+	"codigoRespuesta": "0",
+	"mensajeRespuesta": "Autenticacion valida",
+	"payloadJson": "{\"numeroDocumento\":\"43039273\",\"tipoCliente\":\"CONSUMER\",\"tipoDocumento\":\"2\",\"idPublicoCliente\":\"26750155\",\"idPublicoContrato\":\"35819080\",\"correoCliente\":\"rolando.martinez@claro.com.pe\",\"numeroLinea\":\"16589733\",\"tipoServicio\":\"Postpago\",\"flagMigracion\":\"0\",\"canal\":\"APPMICLARO\",\"flagNotificacionPendientes\":\"1\",\"tecnologia\":\"Fija\",\"tecnologiaServicio\":\"HFC\",\"idCicloFact\":\"01\",\"codigoPlan\":\"\",\"idCliente\":\"26750155\",\"nombreCliente\":\"ROLANDO\",\"apellidoCliente\":\"MARTINEZ ROSPIGLIOSI\",\"idTransaccion\":\"8clbjkijgc3fafi109in\",\"fechaNacimiento\":\"\",\"idOfertaProducto\":\"\",\"codigoServicio\":\"\",\"nombreComercial\":\"\",\"tokenSSO\":\"aabo1qlp2rnqu95jcmjqu2btue97tgp44u26sdstch21eqfqv6ouhj72en06ldr47riu6ate0kab9upqga6p3e1pji3kaped9ed9sptb5f10bg2f5m1l46hcu51p19vpo75lk7l3udn5nqg2r3jgga81hb52flt2ubq8p35v1hg0gt4ndgr4ej7p4ta9hrn0ga8rq7t3iat7m\",\"puntoVenta\":\"APPMICLARO\",\"idTipoCliente\":\"2\",\"umbralLimiteCredito\":\"0\",\"familia\":\"HFC\",\"transaccionNegocio\":\"2\",\"exp\":1710437924}"
+}

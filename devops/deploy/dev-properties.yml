@@ -1,0 +1,12 @@
+- Properties:
+    namems: ms-mfosiptelproductos-rest
+    port: 8011
+    containerPort: 8080
+    tag: dev
+    aplicacion: clarosites
+    containerName: mfosiptelproductos
+    ecs_cluster: CLUSTER-ECS-CLARO-SITES-DEV
+    internal_invoke: 0
+    memory-reservation: 384
+    environment: desarrollo
+    loadBalancerARN: arn:aws:elasticloadbalancing:us-east-1:957838095201:loadbalancer/net/NLB-CLARO-SITES-DEV/14be66f4ffd4494f

@@ -1,0 +1,27 @@
+{
+	"auditResponse": {
+		"idTransaccion": "54f57bd9-5a7a-4d2b-9a31-59016a04f7bb",
+		"metodo": "productos/consultar",
+		"fecha": "2024-10-30T09:02:10.071-05:00",
+		"codigoRespuesta": "0",
+		"descripcionRespuesta": "serviciosclaro - Operacion Exitosa"
+	},
+	"productos": [
+		{
+			"tipoServicio": "Postpago",
+			"numeroLinea": "51997497564",
+			"cargoMensual": "74.90",
+			"idPublicoContrato": "MIG000033922204",
+			"idPublicoCliente": "50233136",
+			"idCicloFact": "08",
+			"tecnologia": "Movil",
+			"tecnologiaServicio": "GSM",
+			"flagMigracion": "1",
+			"nombrePaquete": "Postpago",
+			"nombreComercial": "Max Ilim 74.90",
+			"tipoCliente": "CONSUMER",
+			"idPrivadoCustomer": "50233136",
+			"alias": ""
+		}
+	]
+}

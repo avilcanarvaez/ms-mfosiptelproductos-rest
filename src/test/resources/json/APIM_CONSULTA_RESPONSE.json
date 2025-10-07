@@ -1,0 +1,193 @@
+{
+  "MessageResponse": {
+    "Header": {
+      "HeaderResponse": {
+        "consumer": "",
+        "pid": "12345680",
+        "timestamp": "2024-11-14T12:01:35-05:00",
+        "VarArg": "",
+        "status": {
+          "type": "0",
+          "code": "0",
+          "message": "EJECUCIÓN CON ÉXITO",
+          "msgid": "DPS02-72e10b70-fc1f-4504-82a1-6c5101c89870"
+        }
+      }
+    },
+    "Body": {
+      "auditResponse": {
+        "idTransaccion": "50g95de7ge72654k7mj7",
+        "mensajeError": "",
+        "codigoRespuesta": "0",
+        "mensajeRespuesta": "serviciosclaro - Operacion Exitosa"
+      },
+      "aliasUsuario": "RENATO JEAN CARLO ZARZOSA GARAY",
+      "sucursales": [
+        {
+          "codId": "34567068",
+          "customerId": "51103911",
+          "customerCCLDB": "51103911",
+          "alias": "Móvil 1",
+          "nombrePlan": "Max Int. 39 Colaborador",
+          "nombrePaquete": "",
+          "idTipo": "2",
+          "tipo": "Postpago",
+          "plataforma": "BSCS",
+          "idCategoria": "1",
+          "categoria": "Movil",
+          "tecnologia": "GSM",
+          "tecnologiaServicio": "GSM",
+          "telefono": "51997102231",
+          "cargoFijo": "39",
+          "cicloFacturacion": "20",
+          "direccion": "",
+          "tipoCliente": "Empleado Claro",
+          "flagEmpleado": true,
+          "flagFullClaro": false,
+          "detalleSucursales": [
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            },
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            },
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            }
+          ],
+          "codPlan": "2294",
+          "customerIdPrivado": "51103911"
+        },
+        {
+          "codId": "38359194",
+          "customerId": "51177759",
+          "customerCCLDB": "51177759",
+          "alias": "Casa 1",
+          "nombrePlan": "Plan HFC 3PLay",
+          "nombrePaquete": "3 PLAY",
+          "idTipo": "2",
+          "tipo": "Postpago",
+          "plataforma": "BSCS",
+          "idCategoria": "4",
+          "categoria": "TV",
+          "tecnologia": "Cable",
+          "tecnologiaServicio": "HFC",
+          "telefono": "5117441582",
+          "cargoFijo": "120.5",
+          "cicloFacturacion": "05",
+          "direccion": "JR MANUEL CANDAMO 684  INTERIOR Piso LINCE 1 CD PARQUE PEDRO RUIZ GALLO A UNA CUADRA DEL PARQUE PEDRO RUIZ GALLO  970112314",
+          "tipoCliente": "Masivo",
+          "flagEmpleado": false,
+          "flagFullClaro": false,
+          "detalleSucursales": [
+            {
+              "servicio": "Internet",
+              "subtitulo": "INTERNET 600 MBPS",
+              "contratado": true
+            },
+            {
+              "servicio": "TV",
+              "subtitulo": "CLARO HDTV SUPERIOR (1 HD)",
+              "contratado": true
+            },
+            {
+              "servicio": "Telefonía",
+              "subtitulo": "TELEFONIA 1000",
+              "contratado": true
+            }
+          ],
+          "codPlan": "1492",
+          "customerIdPrivado": "51177759"
+        },
+        {
+          "codId": "37859792",
+          "customerId": "53817194",
+          "customerCCLDB": "53817194",
+          "alias": "Casa 2",
+          "nombrePlan": "Plan 1 Play Internet",
+          "nombrePaquete": "1 PLAY",
+          "idTipo": "2",
+          "tipo": "Postpago",
+          "plataforma": "BSCS",
+          "idCategoria": "3",
+          "categoria": "Internet",
+          "tecnologia": "FTTH",
+          "tecnologiaServicio": "FTTH",
+          "telefono": "CID.22043266",
+          "cargoFijo": "65",
+          "cicloFacturacion": "20",
+          "direccion": "AV JOSE GALVEZ BARRENECHEA 200  DPTO. Piso 3 . TORRE 1 DPTO 306 -12.088674,-77.01436  AV JOSE GALVEZ BARRENECHEA 200 DPTO 306 TORRE 1 PISO 3",
+          "tipoCliente": "Masivo",
+          "flagEmpleado": false,
+          "flagFullClaro": false,
+          "detalleSucursales": [
+            {
+              "servicio": "Internet",
+              "subtitulo": "FTTH INTERNET 150 MBPS",
+              "contratado": true
+            },
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            },
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            }
+          ],
+          "codPlan": "1496",
+          "customerIdPrivado": "53817194"
+        },
+        {
+          "codId": "CONTR0096135305",
+          "customerId": "CUST0000638955",
+          "customerCCLDB": "CUST0000638955",
+          "alias": "",
+          "nombrePlan": "Max Ilim 60.90",
+          "nombrePaquete": "",
+          "idTipo": "2",
+          "tipo": "Postpago",
+          "plataforma": "BSCSIX",
+          "idCategoria": "1",
+          "categoria": "Movil",
+          "tecnologia": "GSM",
+          "tecnologiaServicio": "GSM",
+          "telefono": "51970112314",
+          "cargoFijo": "30.45",
+          "cicloFacturacion": "19",
+          "direccion": "",
+          "tipoCliente": "Masivo",
+          "flagEmpleado": false,
+          "flagFullClaro": false,
+          "detalleSucursales": [
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            },
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            },
+            {
+              "servicio": "",
+              "subtitulo": "",
+              "contratado": false
+            }
+          ],
+          "codPlan": "MaxIlim60_90SY_VM2One",
+          "customerIdPrivado": "104262890"
+        }
+      ]
+    }
+  }
+}

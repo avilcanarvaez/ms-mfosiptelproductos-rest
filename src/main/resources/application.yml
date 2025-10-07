@@ -1,0 +1,127 @@
+microservicio:
+  name: ms-mfOsiptelProductos-rest
+  componente: productos
+  metodo:
+    consultarProductos: consultar
+
+ws:
+  headers:
+    apim:
+      timestamp: yyyy-MM-dd'T'HH:mm:ss
+      userId: EAI
+      Accept: application/json
+    body:
+      consumer: 
+      country: PE
+      dispositivo: APPMICLARO
+      language: ES
+      modulo: consumospostpago
+      msgType: Request
+      operation: /serviciosclaro/obtenerDatosPlan
+      pid: 12345680
+      system: APPMICLARO
+      timestamp: yyyy-MM-dd'T'HH:mm:ss
+      userId: E700224
+      #wsip: 192.168.58.5
+      wsIp: 192.168.24.30
+  proxyDos:
+    nombre: ms-mfOsiptelToken-rest
+    metodo:
+      generaToken:
+        nombre: generaToken
+        url: https://service.imiclaroapp.com.pe/clarosites/token/generatoken
+        timeout:
+          connection: 2000
+          request: 2000
+      remueveToken:
+        nombre: remueveToken
+        url: http://172.17.0.1:8000/token/remuevetoken
+        timeout:
+          connection: 2000
+          request: 2000
+  proxyTres:
+    nombre: hash-session
+    metodo:
+      hashsession:
+        nombre: hashsession
+        url: http://172.17.0.1:8090/api/session/hash/
+        #url: https://redis-claro.herokuapp.com/api/session/hash/
+        timeout:
+          connection: 1000
+          request: 1000
+      consultar:
+        nombre: consultarRedis
+        url: http://172.17.0.1:8090/api/session/hash/{idTransaccion}
+        #url: https://redis-claro.herokuapp.com/api/session/hash/{idTransaccion}
+        timeout:
+          connection: 1000
+          request: 1000
+  proxyCuatro:
+    nombre: ms-mfOsiptelSeguridad-rest
+    metodo:
+      obtenerPayload:
+        nombre: obtenerPayload
+        url: https://desarrollo.imiclaroapp.com.pe/clarosites/seguridad/obtenerpayload
+        timeout:
+          connection: 1000
+          request: 1000
+  proxyQuinto:
+    nombre: datos-lineas
+    metodo:
+      nombre: consultarProductos
+      url: https://clientes.cla.pe/api/v1/serviciosclaro/datosplanservicios
+      timeout:
+        connection: 10000
+        request: 10000
+        
+flag:
+  postpago:
+    act: 1
+    serv: 2
+    tecn: 1
+  prepago:
+    act: 0
+    serv: 1
+    tecn: 1
+  fija:
+    act: 0
+    serv: 2
+    tecn: 2,3
+
+tipoCliente:
+  masivo : 1
+
+fallas:
+  codigo:
+    idf0: 0
+    idt1: -1
+    idt2: -2
+    idt3: -3
+    idt4: -4
+    idt5: -5
+    idt6: -6
+  mensaje:
+    idf0: Operación Exitosa
+    idt1: Error de timeout en el insumo [$e] causado por :$c
+    idt2: Error de disponibilidad en el insumo [$e] causado por :$c
+    idt3: Ocurrió un error inesperado - Error [$c]
+    idt4: Se debe enviar campos obligatorios
+    idt5: JWT request no es valido
+    idt6: No se pudo obtener valores de Redis
+
+spring:
+  jackson:
+    default-property-inclusion: NON_NULL
+  datasource:
+    driverClassName: com.mysql.jdbc.Driver
+    url: jdbc:mysql://dbauroraclarodev.cx053an4mesk.us-east-1.rds.amazonaws.com:3306/dbclarositesdev
+    username: userclarosites
+    password: us3rcl4r0s1t3s2021*
+    #PROD
+    #url: jdbc:mysql://clarosites-cluster-produccion.cluster-cx053an4mesk.us-east-1.rds.amazonaws.com:3306/dbclarositesprod
+    #username: userclarosites
+    #password: us3rMsCl4r0s1t3s
+  jpa:
+    hibernate.ddl-auto: none
+    generate-ddl: false
+    show-sql: false
